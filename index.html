@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kya Shee — Computer Science student and IT internship applicant.">
+  <title>Kya Shee | Computer Science</title>
+  <style>
+    :root{--navy:#102b62;--blue:#245bd0;--ink:#17243a;--muted:#65738a;--line:#e3eaf5;--bg:#f3f6fc}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);line-height:1.6}
+    .hero{background:linear-gradient(125deg,#0c2251,#174aab 62%,#2e65d8);color:white;padding:58px 22px 76px}
+    .wrap{max-width:1040px;margin:auto}
+    .hero-inner{display:flex;align-items:center;justify-content:space-between;gap:35px}
+    .eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:12px;font-weight:700;color:#c7d9ff}
+    h1{font-size:clamp(38px,6vw,60px);line-height:1.05;margin:12px 0 10px;letter-spacing:-.04em}
+    .subtitle{font-size:16px;color:#e0eaff;margin:0 0 22px}
+    .contact{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:14px;color:#f0f5ff}
+    .photo{width:190px;height:245px;object-fit:cover;object-position:center 30%;border:5px solid rgba(255,255,255,.9);border-radius:18px;box-shadow:0 18px 50px #061b4b88;background:#fff}
+    main{max-width:1040px;margin:-30px auto 60px;padding:0 22px;position:relative}
+    .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 28px;margin:18px 0;box-shadow:0 12px 35px rgba(22,50,98,.06)}
+    h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin:0 0 16px}
+    p{margin:5px 0}
+    .meta{color:var(--muted);font-size:14px}
+    .skill-grid,.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+    .skill{padding:14px 16px;background:#f5f8ff;border:1px solid #e5edff;border-radius:12px}
+    .skill strong{display:block;color:var(--navy);margin-bottom:3px}
+    .project{padding:16px;border:1px solid var(--line);border-radius:13px;background:#fff}
+    .project h3{font-size:15px;margin:0 0 5px;color:var(--navy)}
+    .year{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--blue);font-weight:800;margin:20px 0 9px}
+    ul{padding-left:19px;margin:7px 0}
+    li{margin:4px 0}
+    .footer{text-align:center;color:var(--muted);font-size:12px;padding:18px}
+    @media(max-width:650px){
+      .hero-inner{align-items:flex-start;flex-direction:column-reverse}
+      .photo{width:145px;height:185px}
+      .card{padding:21px 19px}
+      .hero{padding-top:38px}
+    }
+    @media print{
+      body{background:white}
+      .hero{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+      .card{break-inside:avoid;box-shadow:none}
+    }
+  </style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <div class="eyebrow">Curriculum Vitae · IT Internship</div>
+      <h1>Kya Shee</h1>
+      <p class="subtitle">Computer Science Student · Fifth Year</p>
+      <div class="contact">
+        <span>☎ 09428810053</span>
+        <span>✉ <a href="mailto:kyashee05@gmail.com" style="color:inherit">kyashee05@gmail.com</a></span>
+      </div>
+    </div>
+    <img class="photo" src="profile-photo.jpg" alt="Kya Shee profile photo">
+  </div>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Profile</h2>
+    <p>Fifth-year Computer Science student with academic project experience in web development, software development, machine learning, computer vision, and database systems. Seeking an IT internship to develop practical skills, gain professional experience, and build a stronger understanding of real-world software development. Open to learning new technologies and improving through hands-on work and teamwork.</p>
+  </section>
+
+  <section class="card">
+    <h2>Education</h2>
+    <strong>Polytechnic University (Kyaing Tong)</strong>
+    <p>Computer Science · Fifth Year</p>
+    <p class="meta">Expected Graduation: 2027</p>
+    <p><strong>CGPA: 3.39</strong></p>
+  </section>
+
+  <section class="card">
+    <h2>Technical Skills</h2>
+    <div class="skill-grid">
+      <div class="skill"><strong>Programming</strong>Python, Java, C++, C#, PHP</div>
+      <div class="skill"><strong>Web Development</strong>HTML, CSS, JavaScript, J2EE</div>
+      <div class="skill"><strong>Database</strong>Database Management, Advanced Database</div>
+      <div class="skill"><strong>AI &amp; Computer Vision</strong>Machine Learning, Computer Vision</div>
+      <div class="skill"><strong>Tools</strong>Android Studio, GitHub</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Academic Projects</h2>
+    <div class="year">Second Year</div>
+    <div class="project-grid">
+      <div class="project"><h3>Hotel Information System (HTML)</h3><p class="meta">Hotel information website built with HTML.</p></div>
+      <div class="project"><h3>Hotel Booking System (HTML + CSS)</h3><p class="meta">Hotel booking website styled with HTML and CSS.</p></div>
+      <div class="project"><h3>Food Delivery System</h3><p class="meta">Food delivery web project using JavaScript.</p></div>
+      <div class="project"><h3>Web Chat Application System</h3><p class="meta">Web-based chat application developed with J2EE.</p></div>
+      <div class="project"><h3>Bamboo Information System</h3><p class="meta">Project-show system presenting information about bamboo.</p></div>
+    </div>
+
+    <div class="year">Third Year</div>
+    <div class="project-grid">
+      <div class="project"><h3>Blood Donation System</h3><p class="meta">Blood donation management project developed with PHP.</p></div>
+      <div class="project"><h3>Banking &amp; Loan Management System</h3><p class="meta">Banking and loan management project developed with C#.</p></div>
+      <div class="project"><h3>Trash To Treasure</h3><p class="meta">Hackathon team project · Third Prize.</p></div>
+    </div>
+
+    <div class="year">Fourth Year</div>
+    <div class="project-grid">
+      <div class="project"><h3>AI-Based Fitness and Nutrition Recommendation Assistant</h3><p class="meta">Machine-learning project for fitness and nutrition recommendations.</p></div>
+      <div class="project"><h3>Emotion Aware Gestures Control Music Player</h3><p class="meta">Computer-vision project using hand gestures to control music playback.</p></div>
+      <div class="project"><h3>Instant Files Searcher</h3><p class="meta">Project based on Design &amp; Analysis of Algorithms (DAA).</p></div>
+      <div class="project"><h3>Student Attendance Face Recognition System</h3><p class="meta">Face-recognition attendance project using advanced database concepts.</p></div>
+      <div class="project"><h3>Online Examination Management System</h3><p class="meta">Parallel Distributed Systems coursework project.</p></div>
+    </div>
+
+    <div class="year">Fifth Year</div>
+    <div class="project-grid">
+      <div class="project">
+        <h3>AgroSmart Kyaing Tong</h3>
+        <p class="meta">Team project for a project show.</p>
+        <p>Responsible for UI Design &amp; Front-End Interface. Features include location-based crop recommendations, weather forecasts and alerts, and step-by-step planting guidance.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Work Experience</h2>
+    <strong>Courier Order &amp; Records Assistant (Part-time)</strong>
+    <ul>
+      <li>Assisted customers with arranging and booking courier deliveries.</li>
+      <li>Calculated currency conversions and maintained accurate records of orders and payments.</li>
+    </ul>
+    <strong>Private Chinese Tutor (Part-time)</strong>
+    <ul>
+      <li>Provided private Chinese lessons covering vocabulary, pronunciation, and grammar.</li>
+      <li>Helped students improve their Chinese communication and conversational skills.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Language</h2>
+    <p><strong>Chinese:</strong> Fluent · HSK Level 5</p>
+    <p><strong>English:</strong> Intermediate</p>
+  </section>
+
+  <div class="footer">Kya Shee · Curriculum Vitae</div>
+</main>
+</body>
+</html>
